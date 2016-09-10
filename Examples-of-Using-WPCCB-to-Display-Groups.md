@@ -6,6 +6,11 @@ How exactly do you get access to the posts or fields associated with a specific 
 ## Display Group Description
     get_the_content();
 
+## Display Group Image
+    if ( has_post_thumbnail() ) {
+        the_post_thumbnail();
+    }
+
 ## Display Day of Week
     $term_list = wp_get_post_terms( get_the_ID(), 'group_days' );
     foreach ( $term_list as $term_single ) {
