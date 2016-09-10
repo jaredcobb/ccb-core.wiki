@@ -1,5 +1,5 @@
-== In Posts ==
+== In Posts
 
-== In Taxonomies ==
+== In Taxonomies
 
-== In Post Meta ==
+== In Post Meta
