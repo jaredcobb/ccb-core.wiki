@@ -1,0 +1,13 @@
+How exactly do you get access to the posts or fields associated with a specific group?
+
+## Display Group Name
+    get_the_title();
+
+## Display Group Description
+    get_the_content();
+
+## Display Day of Week
+    $term_list = wp_get_post_terms( get_the_ID(), 'group_days' );
+    foreach ( $term_list as $term_single ) {
+        echo $term_singe->name;
+    }
