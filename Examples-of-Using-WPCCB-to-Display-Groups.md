@@ -9,5 +9,5 @@ How exactly do you get access to the posts or fields associated with a specific 
 ## Display Day of Week
     $term_list = wp_get_post_terms( get_the_ID(), 'group_days' );
     foreach ( $term_list as $term_single ) {
-        echo $term_singe->name;
+        echo $term_single->name;
     }
