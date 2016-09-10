@@ -13,10 +13,10 @@ The taxonomies are stored in the term_taxonomy table. The relevant taxonomies ar
 
 ## In Post Meta
 The custom fields associated with the Groups Custom Post Type in WPCCB are stored in the postmeta database table as follows:
-1. leader_full_name
-1. leader_email
-1. group_calendar_feed
-1. longitude
-1. latitude
-1. address_line_1
-1. address_line_2
+  1. leader_full_name
+  1. leader_email
+  1. group_calendar_feed
+  1. longitude
+  1. latitude
+  1. address_line_1
+  1. address_line_2
