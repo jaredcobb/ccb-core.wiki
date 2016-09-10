@@ -16,3 +16,9 @@ How exactly do you get access to the posts or fields associated with a specific 
     foreach ( $term_list as $term_single ) {
         echo $term_single->name;
     }
+
+## Display Time of Day
+    $times_list = wp_get_post_terms( get_the_ID(), 'group_times' );
+    foreach ( $times_list as $time_single) {
+        echo $time_single->name;
+    }
