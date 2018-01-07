@@ -10,7 +10,7 @@ CCB Core is intended to be a plugin _for Developers, Designers, and Site Adminis
 
 ### Customize & Extend
 
-Out of the box, CCB Core provides a basic integration with the `group_profiles` and `public_calendar_listing` services. It uses a [Synchronizer](Synchronizer) in order to import [CCB Entities](CCB-Entities) as [Custom Post Types](Custom-Post-Types), [Custom Taxonomies](Custom-Taxonomies), and Post Meta.
+Out of the box, CCB Core provides a basic integration with the `group_profiles` and `public_calendar_listing` services. It uses a `CCB_Core_Synchronizer` class in order to import [CCB Entities](CCB-Entities) as [Custom Post Types](Custom-Post-Types), [Custom Taxonomies](Custom-Taxonomies), and Post Meta.
 
 There are **three** main ways to customize or extend (build upon) this plugin.
 
