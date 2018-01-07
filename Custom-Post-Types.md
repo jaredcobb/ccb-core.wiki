@@ -19,7 +19,7 @@ All Custom Post Type Classes inhert from (extend) a parent class called `CCB_Cor
 
 ### Methods
 
-####`get_post_args()`
+#### `get_post_args()`
 
 This method should return an array of `$args` that define this new WordPress Custom Post Type. These are the same `$args` that are used by [`register_post_type`](https://codex.wordpress.org/Function_Reference/register_post_type).
 
@@ -71,7 +71,7 @@ public function get_post_api_map( $maps ) {
 }
 ```
 
-####`get_post_settings_definitions( $settings )`
+#### `get_post_settings_definitions( $settings )`
 
 Argument | Description
 --- | ---
