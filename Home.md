@@ -1,1 +1,0 @@
-Welcome to the ccb-core wiki! These pages are designed for Jared Cobb to consider integrating into his existing documentation. :)
