@@ -25,7 +25,7 @@ This method should return an array of `$args` that define this new WordPress Cus
 
 #### `get_post_api_map( $maps )`
 
-Argument | Description
+Parameter | Description
 --- | ---
 `$maps` | An array of maps that define the API service name, nodes, and mapping of Entity properties to post properties and post meta.
 
@@ -73,7 +73,7 @@ public function get_post_api_map( $maps ) {
 
 #### `get_post_settings_definitions( $settings )`
 
-Argument | Description
+Parameter | Description
 --- | ---
 `$settings` | An array that contains a settings page, settings section, and settings fields, that get used by [`add_submenu_page()`](https://developer.wordpress.org/reference/functions/add_submenu_page/) and [`settings_fields()`](https://codex.wordpress.org/Function_Reference/settings_fields).
 
