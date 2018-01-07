@@ -6,7 +6,7 @@ This wiki is geared towards developers who wish to extend and customize the plug
 
 ### Why CCB Core?
 
-CCB Core is intended to be a plugin _for developers_ that provides a framework for synchronizing Church Community Builder API data into WordPress.
+CCB Core is intended to be a plugin _for Developers, Designers, and Site Administrators_ that provides a framework for synchronizing Church Community Builder API data into WordPress.
 
 ### Customize & Extend
 
