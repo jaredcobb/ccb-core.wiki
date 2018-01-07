@@ -9,7 +9,7 @@ Class | API Service | Entity | Custom Post Type
 
 ## Example Class
 
-There is an example class in `/includes/post-types/class-example-post-type.php`
+There is an example class in `/includes/post-types/class-example-post-type.php`. You can also look at the `CCB_Core_Group` and `CCB_Core_Calendar` classes.
 
 ## Creating A Class
 
