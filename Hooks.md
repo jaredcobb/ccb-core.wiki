@@ -66,19 +66,19 @@ Parameter | Type | Description
 Returns a collection of all post type / API mappings. This is the main configuration for how the CCB API maps to a custom post type.
 
 ```php
-	// A single map that defines the relationship between the CCB API entity node and the custom post type.
-	$map[ {post_type} ] = [
-		'service' => {ccb_service_name},
-		'data' => [ {ccb_query_string_parameters} ],
-		'nodes' => [ {node list that maps to a single entity} ],
-		'fields' => [
-			{entity_name_node} => 'post_title',
-			{entity_description_node} => 'post_content',
-			{any_other_node} => 'post_meta',
-			{any_other_node} => 'post_meta',
-			{any_other_node} => 'post_meta',
-		],
-	];
+// A single map that defines the relationship between the CCB API entity node and the custom post type.
+$map[ {post_type} ] = [
+	'service' => {ccb_service_name},
+	'data' => [ {ccb_query_string_parameters} ],
+	'nodes' => [ {node list that maps to a single entity} ],
+	'fields' => [
+		{entity_name_node} => 'post_title',
+		{entity_description_node} => 'post_content',
+		{any_other_node} => 'post_meta',
+		{any_other_node} => 'post_meta',
+		{any_other_node} => 'post_meta',
+	],
+];
 ```
 
 Parameter | Type | Description
@@ -90,14 +90,14 @@ Parameter | Type | Description
 Returns a collection of all taxonomy / API mappings. This is the main configuration for how the CCB API maps some of the nodes on an entity to custom taxonomies.
 
 ```php
-	// A single map that defines the relationship between some of the nodes on a CCB entity to custom taxonomies.
-	$map[ {post_type} ]['taxonomies']['hierarchical'][ {taxonomy} ] = [
-		'api_mapping' => {node},
-	];
+// A single map that defines the relationship between some of the nodes on a CCB entity to custom taxonomies.
+$map[ {post_type} ]['taxonomies']['hierarchical'][ {taxonomy} ] = [
+	'api_mapping' => {node},
+];
 
-	$map[ {post_type} ]['taxonomies']['nonhierarchical'][ {taxonomy} ] = [
-		'api_mapping' => [ {node} => {tag_name} ],
-	];
+$map[ {post_type} ]['taxonomies']['nonhierarchical'][ {taxonomy} ] = [
+	'api_mapping' => [ {node} => {tag_name} ],
+];
 ```
 
 Parameter | Type | Description
