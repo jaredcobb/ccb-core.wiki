@@ -52,7 +52,7 @@ Each `$map` in the `$maps` array is inserted with its custom post type `slug` as
 ```
 
 ##### Example Implementation
-```
+```php
 public function get_post_api_map( $maps ) {
 	$maps['ccb_core_person'] = [
 		'service' => 'individual_profiles',
