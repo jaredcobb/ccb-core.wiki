@@ -10,7 +10,7 @@ Class | Entity Property | Post Type | Hierarchical
 
 ## Example Class
 
-There is an example class in `/includes/taxonomies/class-example.php`
+There is an example class in `/includes/taxonomies/class-example-taxonomy.php`
 
 ## Creating A Class
 
