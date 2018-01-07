@@ -1,6 +1,6 @@
 ## Overview
 
-Creating a **Custom Post Type Class** is how you map a [CCB Entity](CCB-Entities.md) to a [Custom Post Type](https://codex.wordpress.org/Post_Types) in WordPress. CCB Core includes two Custom Post Type Classes by default: `CCB_Core_Group` and `CCB_Core_Calendar` which map groups and public calendar events.
+Creating a **Custom Post Type Class** is how you map a [CCB Entity](CCB-Entities) to a [Custom Post Type](https://codex.wordpress.org/Post_Types) in WordPress. CCB Core includes two Custom Post Type Classes by default: `CCB_Core_Group` and `CCB_Core_Calendar` which map groups and public calendar events.
 
 Class | API Service | Entity | Custom Post Type
 --- | --- | --- | ---
@@ -37,8 +37,8 @@ Element | Data Type | Description
 --- | --- | ---
 `service` | string | The CCB API service name (i.e. `group_profiles`, `public_calendar_listing`, etc)
 `data` | array | This is a collection of key / value pairs. Any additional parameters that need to be sent along with the CCB API request are included here. For example, the `public_calendar_listing` requires that we include `date_start`, so we would include `'data' => [ 'date_start' => '2018-01-01' ]`.
-`nodes` | array | This is a path from the `<response>` node all the way to (and including) the node that defines the [CCB Entity](CCB-Entities.md). For example, the `nodes` value for `group_profiles` would be `'nodes' => [ 'groups', 'group' ]`.
-`fields` | array | This is a collection of key / value pairs. Each item is a mapping from a [CCB Entity](CCB-Entities.md) property to a [WP_Post](https://codex.wordpress.org/Class_Reference/WP_Post) property name **or** use `post_meta` to have it saved as post meta.
+`nodes` | array | This is a path from the `<response>` node all the way to (and including) the node that defines the [CCB Entity](CCB-Entities). For example, the `nodes` value for `group_profiles` would be `'nodes' => [ 'groups', 'group' ]`.
+`fields` | array | This is a collection of key / value pairs. Each item is a mapping from a [CCB Entity](CCB-Entities) property to a [WP_Post](https://codex.wordpress.org/Class_Reference/WP_Post) property name **or** use `post_meta` to have it saved as post meta.
 
 Each `$map` in the `$maps` array is inserted with its custom post type `slug` as the key. For example:
 

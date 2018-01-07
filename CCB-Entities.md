@@ -1,6 +1,6 @@
 ## What Is A CCB Entity?
 
-Most of the CCB API services will represent items (such as Groups, Events, People, etc) as a collection of XML nodes. 
+Most of the CCB API services will represent items (such as Groups, Events, People, etc) as a collection of XML nodes.
 
 For example, the `group_profiles` service will send a collection of `<groups>` where each group is represented by a `<group>` node like so:
 
@@ -33,7 +33,7 @@ For example, the `group_profiles` service will send a collection of `<groups>` w
 
 So in general, a **CCB Entity** is _anything_ that can be represented by a CCB API service as a **single XML node**.
 
-If CCB has an API service that organizes a "thing" as a collection of nodes, it can be easily mapped to a new WordPress [Custom Post Type](Custom-Post-Types.md).
+If CCB has an API service that organizes a "thing" as a collection of nodes, it can be easily mapped to a new WordPress [Custom Post Type](Custom-Post-Types).
 
 ## Entity Properties
 
