@@ -4,7 +4,7 @@ There are several hooks that will allow you to customize the synchronization pro
 
 ### Actions
 
-####`ccb_core_before_insert_update_post`
+#### `ccb_core_before_insert_update_post`
 
 This action runs just before a post is inserted or updated during the synchronization process.
 
@@ -15,7 +15,7 @@ Parameter | Type | Description
 `$args` | array | The args that will be used for wp_insert_post.
 `$post_type` | string | The current post type that will be inserted.
 
-####`ccb_core_after_insert_update_post`
+#### `ccb_core_after_insert_update_post`
 
 This action runs just after a post is inserted or updated during the synchronization process.
 
