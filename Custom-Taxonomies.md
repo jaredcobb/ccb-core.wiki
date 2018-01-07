@@ -20,7 +20,7 @@ All Custom Taxonomy Classes inhert from (extend) a parent class called `CCB_Core
 
 ### Methods
 
-####`get_taxonomy_args()`
+#### `get_taxonomy_args()`
 
 This method should return an array of `$args` that define this new WordPress Custom Taxonomy. These are the same `$args` that are used by [`register_taxonomy`](https://codex.wordpress.org/Function_Reference/register_taxonomy).
 
