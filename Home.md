@@ -1,15 +1,15 @@
 ## Quick Start Guide
 
 ### Target Audience
----
+
 This wiki is geared towards developers who wish to extend and customize the plugin. For general usage information visit [https://www.wpccb.com/documentation/](https://www.wpccb.com/documentation/)
 
 ### Why CCB Core?
----
+
 CCB Core is intended to be a plugin _for developers_ that provides a framework for synchronizing Church Community Builder API data into WordPress.
 
 ### Customize & Extend
----
+
 Out of the box, CCB Core provides a basic integration with the `group_profiles` and `public_calendar_listing` services. It uses a [Synchronizer](Synchronizer.md) in order to import [CCB Entities](CCB-Entities.md) as [Custom Post Types](Custom-Post-Types.md), [Custom Taxonomies](Custom-Taxonomies.md), and Post Meta.
 
 There are **three** main ways to customize or extend (build upon) this plugin.
@@ -28,7 +28,7 @@ A [Custom Taxonomy Class](Custom-Taxonomies.md) is how we map some of the proper
 For example, a Group may belong to a Group Type in the same way a Post belongs to a Category. 
 
 ### Recipes
----
+
 There are [a few code samples](Recipes.md) that demonstrate how to customize the plugin and create your own Custom Post Type Classes that map to other CCB API services.
 
 Have you created something that may be useful for others to see? The Wiki is open, please add your example!
