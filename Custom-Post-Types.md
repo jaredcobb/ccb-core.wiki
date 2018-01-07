@@ -9,7 +9,7 @@ Class | API Service | Entity | Custom Post Type
 
 ## Example Class
 
-There is an example class in `/includes/post-types/class-example.php`
+There is an example class in `/includes/post-types/class-example-post-type.php`
 
 ## Creating A Class
 
