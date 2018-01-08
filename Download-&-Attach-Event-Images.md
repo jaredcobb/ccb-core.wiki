@@ -8,7 +8,7 @@ This is a good example of how to leverage the `ccb_core_after_insert_update_post
 
 ## Recipe
 
-This code can exist in your theme's `functions.php` or your own plugin.
+This code can exist in your theme's `functions.php` or your own plugin. **Be sure your API user is authorized to use the `event_profile` service in CCB.**
 
 ```php
 /**
