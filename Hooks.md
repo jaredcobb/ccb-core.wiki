@@ -177,6 +177,15 @@ Parameter | Type | Description
 `$settings` | `array` | The settings used for the API call as defined by the Custom Post Type class.
 `$post_type` | `string` | The current post type being synchronized.
 
+#### `ccb_core_synchronizer_delete_attachment`
+
+Filters whether or not the attachment for this post should also be deleted.
+
+Parameter | Type | Description
+--- | --- | ---
+`$delete` | `bool` | Whether or not the attachment should be deleted.
+`$post_id` | `int` | The post id.
+
 #### `ccb_core_ajax_results_message`
 
 Filters the message that gets output to the user after a synchronization is finished.
