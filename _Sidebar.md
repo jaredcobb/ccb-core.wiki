@@ -6,3 +6,4 @@
 * [Hooks](Hooks)
 * [Recipes](Recipes)
   * [Download & Attach Event Images](Download-&-Attach-Event-Images)
+  * [Synchronize People](Synchronize-People)
