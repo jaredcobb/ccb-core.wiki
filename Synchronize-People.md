@@ -12,7 +12,8 @@ This code can exist in your theme or your own plugin. **Be sure your API user is
 This snippet assumes that you will create a class filename of `class-ccb-core-people.php` and include it in your theme or plugin. So for example, in your theme's `functions.php` file you can do something like:
 
 ```php
-include_once ( get_template_directory() . '/includes/class-ccb-core-people.php' ); // Where /includes/ is the location you've placed the file.
+// Where /includes/ is the location you've placed this class file.
+include_once ( get_template_directory() . '/includes/class-ccb-core-people.php' );
 ```
 
 ```php
