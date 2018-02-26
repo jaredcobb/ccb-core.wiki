@@ -9,3 +9,4 @@ Have you done something interesting that may be of value for others? Please feel
 ## Recipes
 
 [Download & Attach Event Images](Download-&-Attach-Event-Images)
+[Synchronize People](Synchronize-People)
